@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a354cf4a.css",
+    "main.js": "/static/js/main.488bfb41.js",
+    "static/js/453.117b0875.chunk.js": "/static/js/453.117b0875.chunk.js",
+    "static/media/Spider Plant.jpg": "/static/media/Spider Plant.5c6cca0f948d801a16f9.jpg",
+    "static/media/Monstera Deliciosa.jpg": "/static/media/Monstera Deliciosa.c49af8c1a08bdd2026ae.jpg",
+    "static/media/ZZ Plant.jpg": "/static/media/ZZ Plant.7e50bdaabfd0ec28139c.jpg",
+    "static/media/Snake Plant.jpg": "/static/media/Snake Plant.99bcd909c74c3171b76d.jpg",
+    "static/media/background.jpg": "/static/media/background.0e852b84fe6e2881e501.jpg",
+    "static/media/Fiddle Leaf Fig.jpg": "/static/media/Fiddle Leaf Fig.adc5fd37008ce12be716.jpg",
+    "static/media/Calathea Makoyana.jpg": "/static/media/Calathea Makoyana.0bf225d27fe1ec8c2a54.jpg",
+    "index.html": "/index.html",
+    "main.a354cf4a.css.map": "/static/css/main.a354cf4a.css.map",
+    "main.488bfb41.js.map": "/static/js/main.488bfb41.js.map",
+    "453.117b0875.chunk.js.map": "/static/js/453.117b0875.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a354cf4a.css",
+    "static/js/main.488bfb41.js"
+  ]
+}
